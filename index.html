@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor Venezolano | Pastelitos y Tequeños Congelados Gourmet</title>
+    <meta name="description" content="Pastelitos y tequeños venezolanos congelados de alta calidad. Jamón y queso, pollo, pino, pizza, papa con queso y tequeños tradicionales de queso. Haz tu pedido por WhatsApp.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Remix Icons (for crisp icons) -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar" id="announcementBar">
+        <div class="announcement-content">
+            <span class="badge-accent">¡CONGELADOS!</span>
+            <span id="announcementText">🔥 ¡Haz tu pedido congelado y disfruta el auténtico sabor venezolano en casa! Envíos directos.</span>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="main-header" id="mainHeader">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🥟</span>
+                <div class="logo-text">
+                    <span class="brand-name" id="brandName">SABOR <span class="highlight">VENEZOLANO</span></span>
+                    <span class="brand-sub">Pastelitos & Tequeños Congelados</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#productos" class="nav-link"><i class="ri-restaurant-line"></i> Productos</a>
+                <a href="#sabor-bot" class="nav-link"><i class="ri-robot-line"></i> Sabor-Bot AI</a>
+                <a href="#preparacion" class="nav-link"><i class="ri-fire-line"></i> Modo de Preparación</a>
+                <a href="#contacto" class="nav-link"><i class="ri-whatsapp-line"></i> Contacto</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-trigger-btn" id="openCartBtn" aria-label="Ver Carrito">
+                    <i class="ri-shopping-bag-3-line"></i>
+                    <span class="cart-label">Mi Pedido</span>
+                    <span class="cart-badge" id="cartBadgeCount">0</span>
+                </button>
+
+                <button class="admin-trigger-btn" id="openAdminBtn" title="Personalización Interna (Admin Sabor-Bot)">
+                    <i class="ri-settings-4-line"></i>
+                    <span class="admin-tooltip">Panel Interno</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-grid">
+                <div class="hero-text-content">
+                    <div class="hero-badge">
+                        <span class="pulse-dot"></span> 100% Calidad Artesanal Congelada
+                    </div>
+                    <h1 class="hero-title">
+                        El auténtico crujiente del <span class="text-orange">Sabor Venezolano</span> en tu mesa.
+                    </h1>
+                    <p class="hero-description">
+                        Pastelitos rellenos y tequeños artesanos listos para freír o al airfryer. Presentaciones ideales para compartir, fiestas o darte un gusto con el mejor queso criollo.
+                    </p>
+
+                    <div class="hero-features-list">
+                        <div class="feature-item">
+                            <i class="ri-checkbox-circle-fill"></i> Pack 30 Pastelitos (Combinables)
+                        </div>
+                        <div class="feature-item">
+                            <i class="ri-checkbox-circle-fill"></i> Tequeños (20, 24 y 50 Unid.)
+                        </div>
+                        <div class="feature-item">
+                            <i class="ri-checkbox-circle-fill"></i> Listos en 6 minutos
+                        </div>
+                    </div>
+
+                    <div class="hero-cta-group">
+                        <a href="#productos" class="btn btn-primary btn-lg btn-glow">
+                            <i class="ri-shopping-cart-line"></i> Armar Mi Pedido
+                        </a>
+                        <a href="#sabor-bot" class="btn btn-secondary btn-lg">
+                            <i class="ri-robot-2-line"></i> Preguntar a Sabor-Bot
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-card-glow">
+                        <img src="assets/images/hero.png" alt="Tequeños y Pastelitos Venezolanos Crujientes" class="hero-main-img">
+                        <div class="floating-badge badge-top-right">
+                            <span class="icon">🧀</span>
+                            <div class="badge-info">
+                                <strong>Queso Criollo</strong>
+                                <span>Derretido perfecto</span>
+                            </div>
+                        </div>
+                        <div class="floating-badge badge-bottom-left">
+                            <span class="icon">❄️</span>
+                            <div class="badge-info">
+                                <strong>100% Congelados</strong>
+                                <span>Conservan su frescura</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Showcase Section -->
+        <section class="products-section" id="productos">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag"><i class="ri-store-2-line"></i> Nuestro Catálogo Congelado</span>
+                    <h2 class="section-title">Elige tus favoritos y arma tu pedido</h2>
+                    <p class="section-subtitle">Selecciona los rellenos de tus pastelitos o la cantidad de tequeños de queso que necesitas.</p>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Pastelitos Card -->
+                    <div class="product-card" id="cardPastelitos">
+                        <div class="card-badge">PACK PROMO 30 UNID.</div>
+                        <div class="card-image-wrap">
+                            <img src="assets/images/pastelitos.png" alt="Pack Pastelitos Congelados 30 Unidades">
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span class="product-category"><i class="ri-snowflake-line"></i> Congelados</span>
+                                <span class="rating"><i class="ri-star-fill"></i> 4.9 (120+)</span>
+                            </div>
+                            <h3 class="product-title">Pack Pastelitos Venezolanos</h3>
+                            <p class="product-desc">
+                                Deliciosa masa hojaldrada y crujiente. Puedes armar tu <strong>Pack de 30 Unidades</strong> eligiendo la combinación exacta de tus rellenos preferidos:
+                            </p>
+
+                            <!-- Fillings Selector Component -->
+                            <div class="fillings-box">
+                                <div class="fillings-header">
+                                    <span>Distribuye tus 30 Unidades:</span>
+                                    <span class="fillings-counter" id="pastelitosRemaining">Seleccionados: <strong>0 / 30</strong></span>
+                                </div>
+                                <div class="fillings-list">
+                                    <div class="filling-row" data-filling="jamon_queso">
+                                        <div class="filling-name">
+                                            <span class="icon">🥓🧀</span>
+                                            <span>Jamón y Queso</span>
+                                        </div>
+                                        <div class="qty-control">
+                                            <button type="button" class="btn-qty btn-minus" onclick="updateFillingQty('jamon_queso', -5)">-</button>
+                                            <span class="qty-val" id="qty_jamon_queso">0</span>
+                                            <button type="button" class="btn-qty btn-plus" onclick="updateFillingQty('jamon_queso', 5)">+</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="filling-row" data-filling="pollo">
+                                        <div class="filling-name">
+                                            <span class="icon">🍗</span>
+                                            <span>Pollo Mechado / Sazonado</span>
+                                        </div>
+                                        <div class="qty-control">
+                                            <button type="button" class="btn-qty btn-minus" onclick="updateFillingQty('pollo', -5)">-</button>
+                                            <span class="qty-val" id="qty_pollo">0</span>
+                                            <button type="button" class="btn-qty btn-plus" onclick="updateFillingQty('pollo', 5)">+</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="filling-row" data-filling="pino">
+                                        <div class="filling-name">
+                                            <span class="icon">🥩</span>
+                                            <span>Pino (Carne Molida Especiada)</span>
+                                        </div>
+                                        <div class="qty-control">
+                                            <button type="button" class="btn-qty btn-minus" onclick="updateFillingQty('pino', -5)">-</button>
+                                            <span class="qty-val" id="qty_pino">0</span>
+                                            <button type="button" class="btn-qty btn-plus" onclick="updateFillingQty('pino', 5)">+</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="filling-row" data-filling="pizza">
+                                        <div class="filling-name">
+                                            <span class="icon">🍕</span>
+                                            <span>Pizza (Queso, Salsa & Oregano)</span>
+                                        </div>
+                                        <div class="qty-control">
+                                            <button type="button" class="btn-qty btn-minus" onclick="updateFillingQty('pizza', -5)">-</button>
+                                            <span class="qty-val" id="qty_pizza">0</span>
+                                            <button type="button" class="btn-qty btn-plus" onclick="updateFillingQty('pizza', 5)">+</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="filling-row" data-filling="papa_queso">
+                                        <div class="filling-name">
+                                            <span class="icon">🥔🧀</span>
+                                            <span>Papa con Queso (Clásico Andino)</span>
+                                        </div>
+                                        <div class="qty-control">
+                                            <button type="button" class="btn-qty btn-minus" onclick="updateFillingQty('papa_queso', -5)">-</button>
+                                            <span class="qty-val" id="qty_papa_queso">0</span>
+                                            <button type="button" class="btn-qty btn-plus" onclick="updateFillingQty('papa_queso', 5)">+</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="quick-preset-btns">
+                                    <button type="button" class="btn-preset" onclick="applyPreset('mixto')">⚡ Combo Sabor Mixto (6 c/u)</button>
+                                    <button type="button" class="btn-preset" onclick="applyPreset('clasico')">🧀 Solo Jamón y Queso (30u)</button>
+                                </div>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">Precio por Pack (30u):</span>
+                                    <span class="price-amount" id="pricePastelitosDisplay">$16.990</span>
+                                </div>
+                                <button type="button" class="btn btn-primary" id="addPastelitosBtn" onclick="addPastelitosToCart()">
+                                    <i class="ri-add-line"></i> Agregar Pack al Carrito
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tequeños Card -->
+                    <div class="product-card" id="cardTequenos">
+                        <div class="card-badge badge-cheese">100% QUESO BLANCO</div>
+                        <div class="card-image-wrap">
+                            <img src="assets/images/tequenos.png" alt="Tequeños de Queso Venezolanos Congelados">
+                        </div>
+                        <div class="card-body">
+                            <div class="card-meta">
+                                <span class="product-category"><i class="ri-snowflake-line"></i> Congelados Artesanales</span>
+                                <span class="rating"><i class="ri-star-fill"></i> 5.0 (200+)</span>
+                            </div>
+                            <h3 class="product-title">Tequeños Tradicionales de Queso</h3>
+                            <p class="product-desc">
+                                El rey de todas las fiestas y reuniones. Elaborados con abundante queso criollo suave y una masa crujiente dorada. Listos para freír o Airfryer.
+                            </p>
+
+                            <!-- Tequeños Size Selector -->
+                            <div class="size-selector-box">
+                                <label class="selector-title">Selecciona el tamaño del Pack:</label>
+                                <div class="size-options-grid">
+                                    <label class="size-card active" data-size="20">
+                                        <input type="radio" name="tequenosSize" value="20" checked onchange="selectTequenosSize(20)">
+                                        <div class="size-content">
+                                            <span class="units">20 Unidades</span>
+                                            <span class="size-tag">Ideal Parejas</span>
+                                            <span class="size-price" id="priceTequenos20">$8.990</span>
+                                        </div>
+                                    </label>
+
+                                    <label class="size-card" data-size="24">
+                                        <input type="radio" name="tequenosSize" value="24" onchange="selectTequenosSize(24)">
+                                        <div class="size-content">
+                                            <span class="units">24 Unidades</span>
+                                            <span class="size-tag">Reuniones</span>
+                                            <span class="size-price" id="priceTequenos24">$10.490</span>
+                                        </div>
+                                    </label>
+
+                                    <label class="size-card" data-size="50">
+                                        <input type="radio" name="tequenosSize" value="50" onchange="selectTequenosSize(50)">
+                                        <div class="size-content">
+                                            <span class="units">50 Unidades</span>
+                                            <span class="size-tag badge-gold">🔥 Súper Pack Fiesta</span>
+                                            <span class="size-price" id="priceTequenos50">$19.990</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">Seleccionado:</span>
+                                    <span class="price-amount" id="selectedTequenosPrice">$8.990</span>
+                                </div>
+                                <button type="button" class="btn btn-primary" onclick="addTequenosToCart()">
+                                    <i class="ri-add-line"></i> Agregar Tequeños al Carrito
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sabor-Bot Interactive Section -->
+        <section class="bot-section" id="sabor-bot">
+            <div class="container">
+                <div class="bot-wrapper">
+                    <div class="bot-header-banner">
+                        <div class="bot-avatar-large">
+                            🤖
+                            <span class="online-indicator"></span>
+                        </div>
+                        <div class="bot-title-info">
+                            <h2>Sabor-Bot AI <span class="badge-bot">Asistente Virtual</span></h2>
+                            <p>¿Tienes dudas sobre cocción, combos recomendados o qué sabores elegir? ¡Pregúntame abajo!</p>
+                        </div>
+                        <div class="bot-actions-right">
+                            <span class="bot-status"><i class="ri-checkbox-blank-circle-fill"></i> En línea ahora</span>
+                        </div>
+                    </div>
+
+                    <div class="bot-chat-container">
+                        <div class="chat-messages" id="botChatMessages">
+                            <div class="chat-msg msg-bot">
+                                <div class="msg-avatar">🤖</div>
+                                <div class="msg-bubble">
+                                    <p id="botGreetingMsg">¡Hola! Soy <strong>Sabor-Bot</strong> 🥟✨ Tu experto personal en tequeños y pastelitos congelados venezolanos. ¿En qué puedo ayudarte hoy?</p>
+                                    <div class="msg-time">Ahora</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="chat-quick-suggestions">
+                            <span class="suggestions-label"><i class="ri-lightbulb-line"></i> Consultas rápidas:</span>
+                            <div class="quick-tags-wrap" id="quickSuggestionsWrap">
+                                <button type="button" class="tag-btn" onclick="sendQuickBotMsg('¿Cuáles son los sabores de pastelitos?')">🥟 Sabores de Pastelitos</button>
+                                <button type="button" class="tag-btn" onclick="sendQuickBotMsg('¿Cómo se fríen o preparan en Airfryer?')">🔥 Guía de Airfryer & Fritura</button>
+                                <button type="button" class="tag-btn" onclick="sendQuickBotMsg('Recomiéndame un combo perfecto')">⭐ Recomendación de Combo</button>
+                                <button type="button" class="tag-btn" onclick="sendQuickBotMsg('¿Cómo hago mi pedido por WhatsApp?')">📱 ¿Cómo pedir por WhatsApp?</button>
+                            </div>
+                        </div>
+
+                        <div class="chat-input-row">
+                            <input type="text" id="botInputText" placeholder="Escribe tu pregunta aquí (ej: '¿tienen entrega a domicilio?')..." onkeydown="handleBotKey(event)">
+                            <button type="button" class="btn btn-primary btn-send-bot" onclick="sendUserBotMsg()">
+                                <span>Enviar</span> <i class="ri-send-plane-fill"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Preparation Instructions Section -->
+        <section class="prep-section" id="preparacion">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag"><i class="ri-fire-fill"></i> Guía Culinaria</span>
+                    <h2 class="section-title">¿Cómo preparar tus congelados para que queden crocantes?</h2>
+                    <p class="section-subtitle">Paso a paso para lograr el doradito perfecto y el queso súper derretido.</p>
+                </div>
+
+                <div class="prep-grid">
+                    <div class="prep-card">
+                        <div class="prep-icon">🍳</div>
+                        <h3>Fritura Tradicional (Aceite)</h3>
+                        <ul class="prep-steps">
+                            <li><i class="ri-arrow-right-s-line"></i> Calienta abundante aceite a temperatura media-alta (180°C).</li>
+                            <li><i class="ri-arrow-right-s-line"></i> Sumerge los pastelitos o tequeños <strong>directo del congelador</strong> (sin descongelar).</li>
+                            <li><i class="ri-arrow-right-s-line"></i> Fríe durante 4 a 6 minutos girándolos hasta que estén doraditos.</li>
+                            <li><i class="ri-arrow-right-s-line"></i> Retira y deja reposar 2 minutos sobre papel absorbente.</li>
+                        </ul>
+                    </div>
+
+                    <div class="prep-card highlight-card">
+                        <div class="prep-icon">💨</div>
+                        <h3>Airfryer (Freidora de Aire)</h3>
+                        <ul class="prep-steps">
+                            <li><i class="ri-arrow-right-s-line"></i> Precalienta la Airfryer a 190°C por 3 minutos.</li>
+                            <li><i class="ri-arrow-right-s-line"></i> Pincela o rocía ligeramente con aceite vegetal para un crujido extra.</li>
+                            <li><i class="ri-arrow-right-s-line"></i> Cocina durante 8 - 10 minutos a 190°C.</li>
+                            <li><i class="ri-arrow-right-s-line"></i> ¡Listo! Disfruta de un dorado uniforme y bajo en grasa.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WhatsApp Floating CTA Banner -->
+        <section class="whatsapp-banner" id="contacto">
+            <div class="container">
+                <div class="wa-banner-card">
+                    <div class="wa-banner-content">
+                        <div class="wa-icon-large"><i class="ri-whatsapp-fill"></i></div>
+                        <div class="wa-text">
+                            <h2>¿Tienes alguna solicitud especial o evento?</h2>
+                            <p>Atención directa por WhatsApp al <strong id="displayWpNumber">+56951780429</strong>. ¡Respondemos al instante!</p>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/56951780429?text=Hola!%20Quiero%20mas%20informacion%20sobre%20pastelitos%20y%20teque%C3%B1os%20congelados." target="_blank" class="btn btn-whatsapp btn-lg btn-glow" id="directWpLink">
+                        <i class="ri-whatsapp-line"></i> Chatear por WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shopping Cart Modal / Drawer -->
+    <div class="cart-drawer-overlay" id="cartDrawerOverlay" onclick="closeCartDrawer()"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="drawer-header">
+            <div class="drawer-title">
+                <i class="ri-shopping-bag-3-fill"></i>
+                <h3>Tu Pedido Congelado</h3>
+            </div>
+            <button class="close-drawer-btn" onclick="closeCartDrawer()"><i class="ri-close-line"></i></button>
+        </div>
+
+        <div class="drawer-body">
+            <div class="cart-items-list" id="cartItemsList">
+                <div class="empty-cart-msg" id="emptyCartMsg">
+                    <span class="icon">🛒</span>
+                    <p>Tu carrito está vacío.</p>
+                    <small>Agrega tu Pack de 30 Pastelitos o Tequeños para armar el pedido.</small>
+                </div>
+            </div>
+
+            <!-- Customer Details for WhatsApp Order -->
+            <div class="order-form-box" id="orderFormBox">
+                <h4><i class="ri-map-pin-line"></i> Datos de Entrega / Despacho</h4>
+                <div class="input-group">
+                    <label for="custName">Tu Nombre:</label>
+                    <input type="text" id="custName" placeholder="Ej: María González">
+                </div>
+                <div class="input-group">
+                    <label for="custAddress">Dirección o Comuna:</label>
+                    <input type="text" id="custAddress" placeholder="Ej: Av. Providencia 1234, Santiago">
+                </div>
+                <div class="input-group">
+                    <label for="custNotes">Notas Adicionales (Opcional):</label>
+                    <input type="text" id="custNotes" placeholder="Ej: Entrega preferente el fin de semana">
+                </div>
+            </div>
+        </div>
+
+        <div class="drawer-footer">
+            <div class="summary-row">
+                <span>Subtotal Estimado:</span>
+                <span class="summary-price" id="cartSubtotal">$0</span>
+            </div>
+            <p class="summary-note"><i class="ri-truck-line"></i> El costo exacto de envío se coordinará vía WhatsApp.</p>
+            <button class="btn btn-whatsapp btn-block btn-lg" id="btnSendWhatsapp" onclick="sendOrderToWhatsapp()">
+                <i class="ri-whatsapp-line"></i> Enviar Pedido a WhatsApp (+56951780429)
+            </button>
+        </div>
+    </aside>
+
+    <!-- Admin & Customization Modal (Personalizable Internamente) -->
+    <div class="modal-overlay" id="adminModalOverlay">
+        <div class="admin-modal-card">
+            <div class="admin-modal-header">
+                <div class="title-wrap">
+                    <i class="ri-settings-4-fill"></i>
+                    <div>
+                        <h3>Panel de Personalización Interna</h3>
+                        <small>Edita las respuestas de Sabor-Bot, precios y textos sin programar</small>
+                    </div>
+                </div>
+                <button class="close-admin-btn" onclick="closeAdminModal()"><i class="ri-close-line"></i></button>
+            </div>
+
+            <div class="admin-body">
+                <div class="admin-tabs">
+                    <button class="tab-btn active" onclick="switchAdminTab('tab-bot')">🤖 Sabor-Bot QA</button>
+                    <button class="tab-btn" onclick="switchAdminTab('tab-precios')">💰 Precios & Packs</button>
+                    <button class="tab-btn" onclick="switchAdminTab('tab-general')">⚙️ Config General</button>
+                </div>
+
+                <!-- Tab 1: Bot Responses -->
+                <div class="tab-content active" id="tab-bot">
+                    <h4>Mensajes y Respuestas Personalizadas del Bot</h4>
+                    
+                    <div class="form-group">
+                        <label for="cfgBotGreeting">Saludo Inicial de Sabor-Bot:</label>
+                        <textarea id="cfgBotGreeting" rows="2"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cfgBotCombo">Respuesta a "¿Qué combo me recomiendas?":</label>
+                        <textarea id="cfgBotCombo" rows="2"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cfgBotPrep">Respuesta a "Modo de preparación/Airfryer":</label>
+                        <textarea id="cfgBotPrep" rows="2"></textarea>
+                    </div>
+
+                    <hr class="divider">
+                    <h4>Agregar Nueva Pregunta y Respuesta Personalizada</h4>
+                    <div class="custom-qa-form">
+                        <div class="form-group">
+                            <label for="newQaKeyword">Palabra Clave (ej: "delivery", "pagos", "horarios"):</label>
+                            <input type="text" id="newQaKeyword" placeholder="Ej: horario">
+                        </div>
+                        <div class="form-group">
+                            <label for="newQaAnswer">Respuesta del Bot:</label>
+                            <textarea id="newQaAnswer" rows="2" placeholder="Ej: Atendemos de Lunes a Sábado de 10:00 a 20:00 hrs."></textarea>
+                        </div>
+                        <button type="button" class="btn btn-secondary btn-sm" onclick="addNewCustomQA()">
+                            <i class="ri-add-circle-line"></i> Agregar Regla al Bot
+                        </button>
+                    </div>
+
+                    <div class="custom-qa-list" id="customQaList">
+                        <!-- Custom QA items rendered dynamically -->
+                    </div>
+                </div>
+
+                <!-- Tab 2: Prices -->
+                <div class="tab-content" id="tab-precios">
+                    <h4>Ajuste de Precios por Pack</h4>
+                    
+                    <div class="form-grid-2">
+                        <div class="form-group">
+                            <label for="cfgPricePastelitos">Precio Pack 30 Pastelitos ($):</label>
+                            <input type="number" id="cfgPricePastelitos" value="16990">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cfgPriceTequenos20">Precio Tequeños 20 Unid ($):</label>
+                            <input type="number" id="cfgPriceTequenos20" value="8990">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cfgPriceTequenos24">Precio Tequeños 24 Unid ($):</label>
+                            <input type="number" id="cfgPriceTequenos24" value="10490">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cfgPriceTequenos50">Precio Tequeños 50 Unid ($):</label>
+                            <input type="number" id="cfgPriceTequenos50" value="19990">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 3: General -->
+                <div class="tab-content" id="tab-general">
+                    <h4>Configuración de la Tienda</h4>
+
+                    <div class="form-group">
+                        <label for="cfgBrandName">Nombre de la Marca:</label>
+                        <input type="text" id="cfgBrandName" value="SABOR VENEZOLANO">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cfgWpNumber">Número WhatsApp (con código de país sin +):</label>
+                        <input type="text" id="cfgWpNumber" value="56951780429">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cfgAnnouncement">Texto de Barra Superior Promocional:</label>
+                        <input type="text" id="cfgAnnouncement" value="🔥 ¡Haz tu pedido congelado y disfruta el auténtico sabor venezolano en casa! Envíos directos.">
+                    </div>
+                </div>
+            </div>
+
+            <div class="admin-footer">
+                <button type="button" class="btn btn-outline" onclick="resetConfigToDefault()">
+                    <i class="ri-refresh-line"></i> Restaurar Valores Originales
+                </button>
+                <button type="button" class="btn btn-primary" onclick="saveAdminSettings()">
+                    <i class="ri-save-line"></i> Guardar Cambios Internos
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Sabor-Bot Trigger Widget -->
+    <div class="floating-bot-widget" id="floatingBotWidget" onclick="scrollToBot()">
+        <div class="widget-avatar">🤖</div>
+        <div class="widget-info">
+            <span class="widget-title">¿Preguntas sobre el pedido?</span>
+            <span class="widget-sub">Chatea con Sabor-Bot</span>
+        </div>
+        <span class="widget-pulse"></span>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="logo">
+                    <span class="logo-icon">🥟</span>
+                    <span class="brand-name">SABOR <span class="highlight">VENEZOLANO</span></span>
+                </div>
+                <p>Especialistas en la fabricación de pastelitos y tequeños venezolanos congelados de máxima calidad.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Productos</h4>
+                <ul>
+                    <li>Pastelitos (Pack 30u)</li>
+                    <li>Tequeños Tradicionales (20, 24, 50u)</li>
+                    <li>Rellenos: Jamón y Queso, Pollo, Pino, Pizza, Papa con Queso</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto Directo</h4>
+                <ul>
+                    <li><i class="ri-whatsapp-line"></i> +56951780429</li>
+                    <li><i class="ri-snowflake-line"></i> Envíos congelados garantizados</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Sabor Venezolano. Todos los derechos reservados. | Sistema de Pedidos y Sabor-Bot Integrados.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script src="app.js"></script>
+</body>
+</html>
